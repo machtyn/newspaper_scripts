@@ -14,6 +14,13 @@ These scripts are designed to handle common tasks in newspaper archival workflow
 - pip3 (Python package manager)
 - ImageMagick (for image processing scripts)
 
+If in Linux, start a python virtual environment.
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+```
+
 ### Step 1: Install Python Dependencies
 
 Clone or download this repository, then install the required Python packages:
@@ -40,12 +47,12 @@ Some scripts require ImageMagick's `magick` command-line tool. Install it for yo
 
 #### macOS
 ```bash
-brew install imagemagick
+brew install imagemagick libtiff-dev
 ```
 
 #### Linux (Ubuntu/Debian)
 ```bash
-sudo apt-get install imagemagick
+sudo apt install imagemagick libtiff-dev
 ```
 
 #### Linux (Fedora/RHEL)
