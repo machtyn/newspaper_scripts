@@ -94,7 +94,7 @@ python3 combineTiff2PDF.py
 
 ---
 
-### 3. **grayscale.py**
+### 2. **grayscale.py**
 Converts color TIFF images to grayscale while preserving DPI information.
 
 **Features:**
@@ -115,7 +115,7 @@ python3 grayscale.py
 
 ---
 
-### 4. **removeRoll#.py**
+### 3. **removeRoll#.py**
 Removes "Roll ####" prefixes from PDF filenames.
 
 **Features:**
@@ -135,7 +135,7 @@ python3 removeRoll#.py --target_dir C:\path\to\files
 
 ---
 
-### 5. **renameCollectionFiles.py**
+### 4. **renameCollectionFiles.py**
 
 Recursively renames files in subdirectories to <prefix> <directory> 00##.<ext>, resetting the sequence to 0001 per directory.
 
@@ -165,7 +165,7 @@ Dependencies: argparse, os, re, sys
 
 ---
 
-### 6. **renameDate.py**
+### 5. **renameDate.py**
 Batch renames TIFF files by replacing date strings in filenames.
 
 **Features:**
@@ -185,7 +185,7 @@ python3 renameDate.py -old_date 20250520 -new_date 20250523 -directory C:\path
 
 ---
 
-### 7. **renumberFiles.py**
+### 6. **renumberFiles.py**
 Performs double-pass sequential renumbering of files in folders.
 
 **Features:**
@@ -208,7 +208,7 @@ python3 renumberFiles.py -d C:\path\to\files
 
 ---
 
-### 8. **resizeTiff.py**
+### 7. **resizeTiff.py**
 Resizes TIFF images to target dimensions with padding and aspect ratio preservation.
 
 **Features:**
@@ -230,7 +230,7 @@ python3 resizeTiff.py -d C:\path\to\tiff\files
 
 ---
 
-### 9. **splitTiff.py**
+### 8. **splitTiff.py**
 Splits multi-page TIFF files into individual pages using ImageMagick.
 
 **Features:**
@@ -251,7 +251,7 @@ python3 splitTiff.py
 
 ---
 
-### 10. **magickTiff.py**
+### 9. **magickTiff.py**
 Applies image enhancements and LZW compression to TIFF files.
 
 **Features:**
