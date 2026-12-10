@@ -135,7 +135,37 @@ python3 removeRoll#.py --target_dir C:\path\to\files
 
 ---
 
-### 5. **renameDate.py**
+### 5. **renameCollectionFiles.py**
+
+Recursively renames files in subdirectories to <prefix> <directory> 00##.<ext>, resetting the sequence to 0001 per directory.
+
+Features:
+
+    Custom title prefix via CLI (-p / --prefix) or interactive prompt (e.g., "The Salem Leader", "The Salem Democrat")
+
+    Target directory via CLI (-d / --source_dir) or interactive prompt
+
+    Recursive directory traversal with natural sorting for folders and files
+
+    Two-pass rename via temporary names to prevent filename collisions during batch renames
+
+    Preserves original file extensions and skips hidden dotfiles (.)
+
+    Supports --dry-run to preview renames without modifying files
+
+Usage:
+Bash
+
+python3 renameCollectionFiles.py -d /path/to/collection -p "The Salem Leader" --dry-run
+python3 renameCollectionFiles.py -d /path/to/collection -p "The Salem Leader"
+python3 renameCollectionFiles.py -d /path/to/collection -p "The Salem Democrat"
+# Or without arguments for interactive prompts
+
+Dependencies: argparse, os, re, sys
+
+---
+
+### 6. **renameDate.py**
 Batch renames TIFF files by replacing date strings in filenames.
 
 **Features:**
@@ -155,7 +185,7 @@ python3 renameDate.py -old_date 20250520 -new_date 20250523 -directory C:\path
 
 ---
 
-### 6. **renumberFiles.py**
+### 7. **renumberFiles.py**
 Performs double-pass sequential renumbering of files in folders.
 
 **Features:**
@@ -178,7 +208,7 @@ python3 renumberFiles.py -d C:\path\to\files
 
 ---
 
-### 7. **resizeTiff.py**
+### 8. **resizeTiff.py**
 Resizes TIFF images to target dimensions with padding and aspect ratio preservation.
 
 **Features:**
@@ -200,7 +230,7 @@ python3 resizeTiff.py -d C:\path\to\tiff\files
 
 ---
 
-### 8. **splitTiff.py**
+### 9. **splitTiff.py**
 Splits multi-page TIFF files into individual pages using ImageMagick.
 
 **Features:**
@@ -221,7 +251,7 @@ python3 splitTiff.py
 
 ---
 
-### 9. **magickTiff.py**
+### 10. **magickTiff.py**
 Applies image enhancements and LZW compression to TIFF files.
 
 **Features:**
